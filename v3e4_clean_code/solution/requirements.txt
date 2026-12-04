@@ -1,0 +1,11 @@
+# Versions used for everything in this folder (Python 3.12.7, Windows 11, one NVIDIA GPU).
+# train.py, cluster.py and export.py need a CUDA GPU.
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+numpy==2.5.4
+onnx==1.23.1
+onnxruntime==1.30.0
+pyarrow==25.0.1
+pillow==12.3.0
+# datasets: imported by the organisers' evaluate.py (the ridge probe) and test_submission.py
+datasets==5.0.1

@@ -5,6 +5,10 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
+# Generated team training artifacts
+/v3e4_clean_code/cache/
+/v3e4_clean_code/runs/
+
 # Data: only the small sample is tracked; the evaluation set must never be committed
 data/*
 !data/sample.parquet
