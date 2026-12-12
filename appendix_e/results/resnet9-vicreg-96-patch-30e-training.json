@@ -1,0 +1,51 @@
+{
+  "config": {
+    "objective": "vicreg",
+    "epochs": 30,
+    "batch": 96,
+    "width": 32,
+    "directions": 256,
+    "resolution": 96,
+    "patch_weight": 0.25,
+    "seed": 0,
+    "device": "mps"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "correct": 50,
+      "examples": 138,
+      "last_loss": 18.817920684814453,
+      "seconds": 28.1
+    },
+    {
+      "epoch": 3,
+      "correct": 56,
+      "examples": 138,
+      "last_loss": 18.56857681274414,
+      "seconds": 85.0
+    },
+    {
+      "epoch": 10,
+      "correct": 66,
+      "examples": 138,
+      "last_loss": 18.35062599182129,
+      "seconds": 282.6
+    },
+    {
+      "epoch": 20,
+      "correct": 70,
+      "examples": 138,
+      "last_loss": 16.774702072143555,
+      "seconds": 564.6
+    },
+    {
+      "epoch": 30,
+      "correct": 68,
+      "examples": 138,
+      "last_loss": 16.12789535522461,
+      "seconds": 843.2
+    }
+  ],
+  "onnx_bytes": 3496941
+}

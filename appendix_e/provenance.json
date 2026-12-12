@@ -1,0 +1,46 @@
+{
+  "description": "Appendix E artifacts used for the reported local comparison; data and model files are not distributed here.",
+  "data": {
+    "name": "train.parquet",
+    "sha256": "a5da94e1e90b6c62ce325706c8e9046bb3bd94231a621754d6eb76952fe367e4"
+  },
+  "supplied_encoder": {
+    "name": "model-adapted-atto.onnx",
+    "sha256": "38b259f17f4275beb2ffb53dc9ec93e32afdd36b5e40f93d3b641ad171cd9e9f",
+    "vit_coordinates": [
+      0,
+      384
+    ],
+    "training_exclusions_verified": false
+  },
+  "cnn_exports": {
+    "resnet9-lejepa-30e": {
+      "sha256": "0bee0cfd8b3a0fb6da833c5efa6c0f22a44e7b84b36d30e629b98be7506068ec",
+      "resolution": 64
+    },
+    "resnet9-vicreg-30e": {
+      "sha256": "7d53c1c6f960fb702dffd1504772f4507cb16e7df16f8eeac5f5c37751bd5bfc",
+      "resolution": 64
+    },
+    "resnet9-vicreg-96-global-30e": {
+      "sha256": "133deaed9c1bed8c77074efbfa42f66c7042b3cc30f994e4f8872df1258d3a25",
+      "resolution": 96
+    },
+    "resnet9-vicreg-96-patch-30e": {
+      "sha256": "e969ac8744c5f5a8dc765c2360a3b53703e50316996645eb4bb65e2d9cd1184a",
+      "resolution": 96
+    }
+  },
+  "training_log_available": {
+    "resnet9-lejepa-30e": false,
+    "resnet9-vicreg-30e": true,
+    "resnet9-vicreg-96-global-30e": true,
+    "resnet9-vicreg-96-patch-30e": true
+  },
+  "source_code_sha256": {
+    "train_resnet_ssl.py": "a01542b2c33020b4283fce139eb3ec1ea4da33db3459e802199b38979c55692a",
+    "compare_resnet_fusion.py": "26b3d2c75a33cabf4dbb81c960b99860188f3628016fc65fba2353e192587dcb",
+    "pilot.py": "324b98c2b8c3aa662a08453a427df1aa43acb5806e803d53010ae2218eb269d7",
+    "probe_onnx.py": "97e300c6e48afb33baaaaf6555cc914206e2cdbfc5f71f42433768cf88ec2b83"
+  }
+}

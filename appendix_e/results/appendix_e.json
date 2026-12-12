@@ -1,0 +1,76 @@
+{
+  "development_images": 138,
+  "results": {
+    "vit": {
+      "correct": 107,
+      "gained_vs_vit": 0,
+      "lost_vs_vit": 0
+    },
+    "resnet9-lejepa-30e": {
+      "correct": 69,
+      "gained_vs_vit": 8,
+      "lost_vs_vit": 46
+    },
+    "vit+resnet9-lejepa-30e": {
+      "correct": 101,
+      "gained_vs_vit": 6,
+      "lost_vs_vit": 12
+    },
+    "vit+resnet9-lejepa-30e-pca320": {
+      "correct": 107,
+      "gained_vs_vit": 6,
+      "lost_vs_vit": 6
+    },
+    "resnet9-vicreg-30e": {
+      "correct": 67,
+      "gained_vs_vit": 6,
+      "lost_vs_vit": 46
+    },
+    "vit+resnet9-vicreg-30e": {
+      "correct": 101,
+      "gained_vs_vit": 5,
+      "lost_vs_vit": 11
+    },
+    "vit+resnet9-vicreg-30e-pca320": {
+      "correct": 100,
+      "gained_vs_vit": 4,
+      "lost_vs_vit": 11
+    },
+    "resnet9-vicreg-96-global-30e": {
+      "correct": 71,
+      "gained_vs_vit": 6,
+      "lost_vs_vit": 42
+    },
+    "vit+resnet9-vicreg-96-global-30e": {
+      "correct": 99,
+      "gained_vs_vit": 4,
+      "lost_vs_vit": 12
+    },
+    "vit+resnet9-vicreg-96-global-30e-pca320": {
+      "correct": 101,
+      "gained_vs_vit": 5,
+      "lost_vs_vit": 11
+    },
+    "resnet9-vicreg-96-patch-30e": {
+      "correct": 68,
+      "gained_vs_vit": 6,
+      "lost_vs_vit": 45
+    },
+    "vit+resnet9-vicreg-96-patch-30e": {
+      "correct": 102,
+      "gained_vs_vit": 7,
+      "lost_vs_vit": 12
+    },
+    "vit+resnet9-vicreg-96-patch-30e-pca320": {
+      "correct": 105,
+      "gained_vs_vit": 9,
+      "lost_vs_vit": 11
+    }
+  },
+  "source_reports": {
+    "resnet9-lejepa-30e": "resnet9-fusion-30e.json",
+    "resnet9-vicreg-30e": "resnet9-fusion-30e.json",
+    "resnet9-vicreg-96-global-30e": "resnet9-resolution-global-30e.json",
+    "resnet9-vicreg-96-patch-30e": "resnet9-resolution-patches-30e.json"
+  }
+}

@@ -1,0 +1,9 @@
+# Environment used to validate this extracted reproduction package.
+# The original experiments did not retain a complete dependency lockfile.
+torch==2.7.1
+numpy==2.2.6
+onnx==1.18.0
+onnxruntime==1.22.0
+pyarrow==20.0.0
+pillow==11.2.1
+datasets==3.6.0
